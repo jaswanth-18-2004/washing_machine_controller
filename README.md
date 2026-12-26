@@ -1,7 +1,9 @@
 # Washing Machine Controller (SystemVerilog)
 
 ## Overview
-A 7-state FSM that runs a wash cycle with three modes and pauses when the door is opened.
+This project implements a washing machine controller in SystemVerilog using a finite state machine. The controller takes the machine through soak, wash, drain, rinse and spin, and signals when the cycle is complete.
+
+The user can select quick, normal or heavy mode, which changes the wash and rinse durations. For safety, opening the door pauses the cycle and switches off all process outputs, and closing it resumes from the same point. The design is verified with directed and random tests that check the outputs on every clock cycle.
 
 ## State Diagram
 ![Diagram](picture/state_diagram.png)
